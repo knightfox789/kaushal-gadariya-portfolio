@@ -1,0 +1,505 @@
+{
+  "generated": "2026-08-26T16:13:07Z",
+  "items": [
+    {
+      "title": "Village Water Budget Calculator",
+      "date": "2026-08-01",
+      "year": "2026",
+      "category": "Water Security",
+      "summary": "A practical decision-support calculator for organising village-level water supply, demand and water-balance calculations.",
+      "image": "assets/images/maps/thumbs/openwell-vs-tubewell.webp",
+      "tags": [
+        "Water Budget",
+        "Water Security",
+        "Decision Support",
+        "Calculator"
+      ],
+      "status": "Developed – public link can be added",
+      "featured": true,
+      "type": "tools",
+      "slug": "village-water-budget-calculator",
+      "file": "content/tools/village-water-budget-calculator.md",
+      "url": "work/tools/village-water-budget-calculator/"
+    },
+    {
+      "title": "Runoff Volume Calculator",
+      "date": "2026-08-01",
+      "year": "2026",
+      "category": "Hydrology",
+      "summary": "A web-based calculation aid for runoff-volume estimation and technical water-resource planning.",
+      "image": "assets/images/maps/thumbs/ndwi-ghod-river-basin.webp",
+      "tags": [
+        "Hydrology",
+        "Runoff",
+        "Water Resources",
+        "Calculator"
+      ],
+      "status": "Developed – public link can be added",
+      "featured": false,
+      "type": "tools",
+      "slug": "runoff-volume-calculator",
+      "file": "content/tools/runoff-volume-calculator.md",
+      "url": "work/tools/runoff-volume-calculator/"
+    },
+    {
+      "title": "Rooftop Rainwater Harvesting Calculator",
+      "date": "2026-08-01",
+      "year": "2026",
+      "category": "Rainwater Harvesting",
+      "summary": "A simple decision-support tool for estimating rooftop rainwater-harvesting potential and system-planning inputs.",
+      "image": "assets/images/maps/thumbs/water-harvesting-structures.webp",
+      "tags": [
+        "Rainwater Harvesting",
+        "Water Conservation",
+        "Calculator",
+        "Decision Support"
+      ],
+      "status": "Developed – public link can be added",
+      "featured": true,
+      "type": "tools",
+      "slug": "rooftop-rainwater-harvesting-calculator",
+      "file": "content/tools/rooftop-rainwater-harvesting-calculator.md",
+      "url": "work/tools/rooftop-rainwater-harvesting-calculator/"
+    },
+    {
+      "title": "Peak Runoff Calculator",
+      "date": "2026-08-01",
+      "year": "2026",
+      "category": "Hydrology",
+      "summary": "A technical web calculator designed to support peak-runoff estimation for watershed, drainage and NRM planning workflows.",
+      "image": "assets/images/maps/thumbs/water-harvesting-structures.webp",
+      "tags": [
+        "Hydrology",
+        "Peak Runoff",
+        "NRM",
+        "Calculator",
+        "Decision Support"
+      ],
+      "status": "Developed – public link can be added",
+      "featured": true,
+      "type": "tools",
+      "slug": "peak-runoff-calculator",
+      "file": "content/tools/peak-runoff-calculator.md",
+      "url": "work/tools/peak-runoff-calculator/"
+    },
+    {
+      "title": "National Hands-on GIS Training for NRM Planning",
+      "date": "2026-07-27",
+      "year": "2026",
+      "category": "Training & Capacity Building",
+      "summary": "Hands-on technical training on GIS and Remote Sensing for water-resource planning, watershed development and NRM programs, including QGIS, open-source datasets, recharge potential and site-suitability analysis.",
+      "image": "assets/images/profile/training-hero.webp",
+      "tags": [
+        "GIS Training",
+        "QGIS",
+        "NRM",
+        "Groundwater Recharge",
+        "Site Suitability"
+      ],
+      "featured": true,
+      "type": "training",
+      "slug": "national-gis-nrm-training-2026",
+      "file": "content/training/national-gis-nrm-training-2026.md",
+      "url": "work/training/national-gis-nrm-training-2026/"
+    },
+    {
+      "title": "Spatial Assessment of Water Harvesting Structures",
+      "date": "2024-05-01",
+      "year": "2024",
+      "category": "NRM & Water Harvesting",
+      "location": "Sabarkantha, Gujarat",
+      "project": "HUF Water Security Project",
+      "summary": "GIS-based inventory of functional and non-functional water harvesting structures, integrating village boundaries, drainage and primary field-survey information for NRM planning and prioritisation.",
+      "image": "assets/images/maps/thumbs/water-harvesting-structures.webp",
+      "full_image": "assets/images/maps/full/water-harvesting-structures.jpg",
+      "tags": [
+        "GIS",
+        "Water Harvesting",
+        "NRM",
+        "Field Survey",
+        "Asset Monitoring"
+      ],
+      "tools": [
+        "ArcGIS",
+        "GIS Analysis",
+        "Primary Survey Data"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "water-harvesting-structures",
+      "file": "content/maps/water-harvesting-structures.md",
+      "url": "work/maps/water-harvesting-structures/"
+    },
+    {
+      "title": "Openwell vs. Tubewell Groundwater Source Analysis",
+      "date": "2024-05-01",
+      "year": "2024",
+      "category": "Groundwater",
+      "location": "Sabarkantha, Gujarat",
+      "project": "HUF Water Security Project",
+      "summary": "Spatial comparison of openwell and tubewell conditions using primary survey data and groundwater-depth classes to support groundwater understanding at village scale.",
+      "image": "assets/images/maps/thumbs/openwell-vs-tubewell.webp",
+      "full_image": "assets/images/maps/full/openwell-vs-tubewell.jpg",
+      "tags": [
+        "Groundwater",
+        "Openwell",
+        "Tubewell",
+        "GIS",
+        "Water Level"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Spatial Analysis",
+        "Primary Survey Data"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "openwell-vs-tubewell",
+      "file": "content/maps/openwell-vs-tubewell.md",
+      "url": "work/maps/openwell-vs-tubewell/"
+    },
+    {
+      "title": "HUF Water Security Project – North Gujarat",
+      "date": "2024-01-01",
+      "year": "2024–Present",
+      "category": "Water Security",
+      "summary": "Technical and program support for community-led water security covering GIS, demand-supply analysis, NRM planning, monitoring, donor reporting, training and technical process development.",
+      "image": "assets/images/maps/thumbs/water-harvesting-structures.webp",
+      "tags": [
+        "Water Security",
+        "GIS",
+        "NRM",
+        "Water Budgeting",
+        "Monitoring",
+        "Donor Reporting"
+      ],
+      "role": "GIS & Technical Expert / Program Management",
+      "featured": true,
+      "type": "projects",
+      "slug": "huf-water-security",
+      "file": "content/projects/huf-water-security.md",
+      "url": "work/projects/huf-water-security/"
+    },
+    {
+      "title": "Pre- and Post-Monsoon Groundwater Level Analysis",
+      "date": "2023-10-01",
+      "year": "2023",
+      "category": "Groundwater Monitoring",
+      "location": "Mahesana, Gujarat",
+      "project": "Atal Bhujal Yojana",
+      "summary": "Pre- and post-monsoon groundwater-level mapping using well-monitoring observations to visualise spatial groundwater conditions and seasonal change.",
+      "image": "assets/images/maps/thumbs/groundwater-level-fluctuation.webp",
+      "full_image": "assets/images/maps/full/groundwater-level-fluctuation.jpg",
+      "tags": [
+        "Groundwater",
+        "Seasonal Fluctuation",
+        "Monitoring",
+        "GIS",
+        "Water Level"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Groundwater Monitoring",
+        "Spatial Analysis"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "groundwater-level-fluctuation",
+      "file": "content/maps/groundwater-level-fluctuation.md",
+      "url": "work/maps/groundwater-level-fluctuation/"
+    },
+    {
+      "title": "Groundwater Quality Spatial Assessment – Mahesana",
+      "date": "2023-10-01",
+      "year": "2023",
+      "category": "Groundwater Quality",
+      "location": "Mahesana, Gujarat",
+      "project": "Atal Bhujal Yojana",
+      "summary": "Multi-parameter groundwater-quality mapping of TDS, EC, pH, nitrate, fluoride and alkalinity using primary monitoring data for spatial interpretation and decision support.",
+      "image": "assets/images/maps/thumbs/groundwater-quality-mahesana.webp",
+      "full_image": "assets/images/maps/full/groundwater-quality-mahesana.jpg",
+      "tags": [
+        "Groundwater",
+        "Water Quality",
+        "GIS",
+        "Monitoring",
+        "Atal Bhujal Yojana"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Spatial Analysis",
+        "Groundwater Monitoring"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "groundwater-quality-mahesana",
+      "file": "content/maps/groundwater-quality-mahesana.md",
+      "url": "work/maps/groundwater-quality-mahesana/"
+    },
+    {
+      "title": "National GIS Consultancy for Watershed DPR Preparation – NABARD & GIZ",
+      "date": "2023-08-01",
+      "year": "2023–2024",
+      "category": "Watershed & GIS",
+      "summary": "National-level technical support and training for GIS-based scientific watershed DPR preparation.",
+      "image": "assets/images/training/training-overlay.webp",
+      "tags": [
+        "NABARD",
+        "GIZ",
+        "Watershed",
+        "GIS",
+        "Training",
+        "DPR"
+      ],
+      "role": "GIS & Technical Expert / Trainer",
+      "featured": true,
+      "type": "projects",
+      "slug": "nabard-giz-gis-dpr",
+      "file": "content/projects/nabard-giz-gis-dpr.md",
+      "url": "work/projects/nabard-giz-gis-dpr/"
+    },
+    {
+      "title": "Temporal Waterbody Assessment using NDWI – Ghod River Basin",
+      "date": "2023-06-01",
+      "year": "2023",
+      "category": "Remote Sensing",
+      "location": "Ghod River Basin, Maharashtra",
+      "project": "ITC Mission Sunehra Kal",
+      "summary": "Basin-scale NDWI analysis using satellite imagery to assess temporal change in surface-water extent between 2015 and 2022.",
+      "image": "assets/images/maps/thumbs/ndwi-ghod-river-basin.webp",
+      "full_image": "assets/images/maps/full/ndwi-ghod-river-basin.jpg",
+      "tags": [
+        "NDWI",
+        "Remote Sensing",
+        "Waterbodies",
+        "Landsat",
+        "Sentinel",
+        "Change Detection"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Remote Sensing",
+        "Raster Analysis"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "ndwi-ghod-river-basin",
+      "file": "content/maps/ndwi-ghod-river-basin.md",
+      "url": "work/maps/ndwi-ghod-river-basin/"
+    },
+    {
+      "title": "NDVI-Based Vegetation Change Assessment",
+      "date": "2023-06-01",
+      "year": "2023",
+      "category": "Remote Sensing",
+      "location": "Maharashtra",
+      "project": "ITC Mission Sunehra Kal",
+      "summary": "Temporal vegetation-change analysis using Landsat-derived NDVI to compare selected plots and quantify positive vegetation change between 2015 and 2022.",
+      "image": "assets/images/maps/thumbs/ndvi-change-assessment.webp",
+      "full_image": "assets/images/maps/full/ndvi-change-assessment.jpg",
+      "tags": [
+        "NDVI",
+        "Remote Sensing",
+        "Landsat",
+        "Change Detection",
+        "Impact Assessment"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Remote Sensing",
+        "Raster Analysis"
+      ],
+      "featured": false,
+      "type": "maps",
+      "slug": "ndvi-change-assessment",
+      "file": "content/maps/ndvi-change-assessment.md",
+      "url": "work/maps/ndvi-change-assessment/"
+    },
+    {
+      "title": "Sustainable Water Resource Management & Livelihood Enhancement",
+      "date": "2023-04-01",
+      "year": "2023–Present",
+      "category": "Water Resources & Livelihoods",
+      "summary": "Technical GIS and groundwater support for a sustainable water-resource management and livelihood-enhancement program supported by Azim Premji Foundation.",
+      "image": "assets/images/maps/thumbs/groundwater-recharge-potential-tonkada.webp",
+      "tags": [
+        "Groundwater",
+        "Hydrogeology",
+        "GIS",
+        "Water Resources",
+        "Training"
+      ],
+      "role": "GIS Expert / Database Management / Trainer",
+      "featured": false,
+      "type": "projects",
+      "slug": "apf-water-livelihood",
+      "file": "content/projects/apf-water-livelihood.md",
+      "url": "work/projects/apf-water-livelihood/"
+    },
+    {
+      "title": "River Basin & Water Resource Impact Assessments",
+      "date": "2022-08-01",
+      "year": "2021–2022",
+      "category": "Impact Assessment",
+      "summary": "GIS, MIS, data analysis and geospatial assessment support for water-resource and river-basin impact studies.",
+      "image": "assets/images/maps/thumbs/ndwi-ghod-river-basin.webp",
+      "tags": [
+        "Impact Assessment",
+        "GIS",
+        "River Basin",
+        "Remote Sensing",
+        "Data Analysis"
+      ],
+      "role": "GIS / MIS / Data Analysis",
+      "featured": false,
+      "type": "projects",
+      "slug": "river-basin-impact-assessments",
+      "file": "content/projects/river-basin-impact-assessments.md",
+      "url": "work/projects/river-basin-impact-assessments/"
+    },
+    {
+      "title": "Groundwater Recharge Potential Zoning – Tonkada",
+      "date": "2022-05-30",
+      "year": "2022",
+      "category": "Recharge Potential & Site Suitability",
+      "location": "Tonkada Village",
+      "project": "Water Resource Planning",
+      "summary": "Village-level groundwater recharge potential zoning integrating drainage and existing water-harvesting structures to support recharge planning and site-suitability assessment.",
+      "image": "assets/images/maps/thumbs/groundwater-recharge-potential-tonkada.webp",
+      "full_image": "assets/images/maps/full/groundwater-recharge-potential-tonkada.jpg",
+      "tags": [
+        "Groundwater Recharge",
+        "GWRPZ",
+        "Site Suitability",
+        "GIS",
+        "NRM"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Weighted Overlay",
+        "Spatial MCDA"
+      ],
+      "featured": true,
+      "type": "maps",
+      "slug": "groundwater-recharge-potential-tonkada",
+      "file": "content/maps/groundwater-recharge-potential-tonkada.md",
+      "url": "work/maps/groundwater-recharge-potential-tonkada/"
+    },
+    {
+      "title": "Atal Bhujal Yojana – Mahesana",
+      "date": "2022-04-01",
+      "year": "2022–Present",
+      "category": "Groundwater Management",
+      "summary": "Groundwater, GIS, data-management and capacity-building support under Atal Bhujal Yojana in Mahesana district, Gujarat.",
+      "image": "assets/images/maps/thumbs/groundwater-quality-mahesana.webp",
+      "tags": [
+        "Groundwater",
+        "Atal Bhujal Yojana",
+        "GIS",
+        "Training",
+        "Monitoring"
+      ],
+      "role": "Water Engineer / GIS Expert / Trainer",
+      "featured": true,
+      "type": "projects",
+      "slug": "atal-bhujal-yojana",
+      "file": "content/projects/atal-bhujal-yojana.md",
+      "url": "work/projects/atal-bhujal-yojana/"
+    },
+    {
+      "title": "Building Informed and Scalable Water Security Solutions for Gujarat",
+      "date": "2022-01-01",
+      "year": "2022",
+      "category": "Study Report",
+      "summary": "Action-research work on water typology and scalable water-security solutions in Gujarat, with contributions across GIS, survey systems, field research, data analysis and reporting.",
+      "image": "assets/images/maps/thumbs/groundwater-recharge-potential-tonkada.webp",
+      "tags": [
+        "Study Report",
+        "Water Security",
+        "Gujarat",
+        "GIS",
+        "Action Research"
+      ],
+      "featured": true,
+      "type": "reports",
+      "slug": "water-security-solutions-gujarat",
+      "file": "content/reports/water-security-solutions-gujarat.md",
+      "url": "work/reports/water-security-solutions-gujarat/"
+    },
+    {
+      "title": "Building Informed and Scalable Water Security Solutions for Gujarat",
+      "date": "2021-04-01",
+      "year": "2021–2022",
+      "category": "Action Research",
+      "summary": "Water typology and solutions study supported by HUF, combining GIS, field research, data management, stakeholder engagement and technical documentation.",
+      "image": "assets/images/maps/thumbs/openwell-vs-tubewell.webp",
+      "tags": [
+        "Water Security",
+        "Action Research",
+        "GIS",
+        "Field Research",
+        "Water Typology"
+      ],
+      "role": "GIS Analyst / MIS / Field Research / Report Support",
+      "featured": false,
+      "type": "projects",
+      "slug": "gujarat-water-typology",
+      "file": "content/projects/gujarat-water-typology.md",
+      "url": "work/projects/gujarat-water-typology/"
+    },
+    {
+      "title": "Identification of Suitable Sites for Groundwater Recharge Structures",
+      "date": "2021-01-01",
+      "year": "2021",
+      "category": "Technical Work",
+      "summary": "Groundwater recharge-potential zoning using Remote Sensing and GIS for identifying suitable recharge-structure locations.",
+      "image": "assets/images/maps/thumbs/groundwater-recharge-potential-tonkada.webp",
+      "tags": [
+        "Groundwater Recharge",
+        "Remote Sensing",
+        "GIS",
+        "Site Suitability"
+      ],
+      "featured": true,
+      "type": "publications",
+      "slug": "recharge-site-identification",
+      "file": "content/publications/recharge-site-identification.md",
+      "url": "work/publications/recharge-site-identification/"
+    },
+    {
+      "title": "Practical Manual on Watershed Planning and Management",
+      "date": "2020-01-01",
+      "year": "2020",
+      "category": "Practical Manual",
+      "summary": "Academic practical manual covering watershed planning and management.",
+      "tags": [
+        "Watershed",
+        "Planning",
+        "Manual",
+        "NRM"
+      ],
+      "featured": false,
+      "type": "publications",
+      "slug": "watershed-planning-manual",
+      "file": "content/publications/watershed-planning-manual.md",
+      "url": "work/publications/watershed-planning-manual/"
+    },
+    {
+      "title": "Practical Manual on Soil and Water Conservation Engineering",
+      "date": "2020-01-01",
+      "year": "2020",
+      "category": "Practical Manual",
+      "summary": "Academic practical manual focused on soil and water conservation engineering.",
+      "tags": [
+        "Soil & Water Conservation",
+        "Manual",
+        "NRM"
+      ],
+      "featured": false,
+      "type": "publications",
+      "slug": "soil-water-conservation-manual",
+      "file": "content/publications/soil-water-conservation-manual.md",
+      "url": "work/publications/soil-water-conservation-manual/"
+    }
+  ]
+}

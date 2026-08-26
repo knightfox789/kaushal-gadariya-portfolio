@@ -1,0 +1,55 @@
+{
+  "name": "Kaushal Gadariya",
+  "professionalTitle": "Water Resources & Geospatial Specialist",
+  "currentRole": "Program Manager – Water Resource Development & GIS",
+  "tagline": "Applying hydrology, groundwater science and geospatial analysis to practical water-security and natural-resource management solutions.",
+  "location": "Ahmedabad, Gujarat, India",
+  "email": "kaushalgadariya@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/kaushal-gadariya-670221b1/",
+  "github": "",
+  "resume": "assets/documents/resume/Kaushal_Gadariya_Updated_Resume_2026.docx",
+  "availability": "Open to suitable technical assignments, consulting engagements, training and collaborative studies.",
+  "stats": [
+    {"value": "5+", "label": "Years in Water Resources & GIS"},
+    {"value": "4", "label": "States Supported Technically"},
+    {"value": "28", "label": "Participants in 2026 National GIS Trainings"},
+    {"value": "12+", "label": "CSOs Supported on Water Security"}
+  ],
+  "expertise": [
+    "Water Resource Management",
+    "Groundwater & Hydrogeology",
+    "GIS & Remote Sensing",
+    "Watershed & NRM Planning",
+    "Groundwater Recharge Potential",
+    "GIS-based Site Suitability",
+    "Water Security & Water Budgeting",
+    "Monitoring & Impact Assessment",
+    "Technical Training & Capacity Building",
+    "Project & Program Management"
+  ],
+  "software": [
+    "ArcGIS Pro",
+    "ArcGIS Desktop / ArcMap",
+    "ArcGIS Online",
+    "ArcGIS Survey123",
+    "QGIS",
+    "KoboToolbox",
+    "Advanced Excel",
+    "Looker Studio",
+    "SPSS"
+  ],
+  "geospatial": [
+    "Watershed Delineation",
+    "Hydrological Analysis",
+    "Terrain & Slope Analysis",
+    "Raster & Vector Analysis",
+    "Weighted Overlay",
+    "Spatial MCDA",
+    "NDVI / NDWI",
+    "Temporal Change Detection",
+    "Groundwater Recharge Zoning",
+    "Site Suitability Analysis",
+    "Cartography & Thematic Mapping",
+    "Field GIS & Data Validation"
+  ]
+}

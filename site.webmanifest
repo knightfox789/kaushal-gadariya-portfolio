@@ -1,0 +1,9 @@
+{
+  "name": "Kaushal Gadariya – Professional Portfolio",
+  "short_name": "KG Portfolio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7fafb",
+  "theme_color": "#0b2339",
+  "icons": []
+}
